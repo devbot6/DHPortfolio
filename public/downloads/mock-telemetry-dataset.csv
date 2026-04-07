@@ -1,0 +1,5 @@
+timestamp,robot_id,temperature_c,battery_pct,state,alerts
+2026-04-05T08:00:00Z,RBT-01,37.4,91,idle,0
+2026-04-05T08:00:30Z,RBT-01,38.1,90,moving,0
+2026-04-05T08:01:00Z,RBT-02,39.8,74,charging,1
+2026-04-05T08:01:30Z,RBT-03,36.9,83,loading,0

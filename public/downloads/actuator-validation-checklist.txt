@@ -1,0 +1,7 @@
+Actuator Validation Checklist
+
+1. Verify supply voltage and current limits before energizing.
+2. Confirm encoder polarity and motion direction on low-speed jog.
+3. Log no-load current draw and temperature after two minutes.
+4. Validate limit behavior and emergency stop response.
+5. Record controller configuration and firmware revision.
